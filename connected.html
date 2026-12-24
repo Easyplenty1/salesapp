@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>Sales App</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body><div class="done" role="status"><img src="icon.png" alt=""><h1 id="h">Connecting your Gmail...</h1><p id="p">Please wait. Do not close this page.</p></div>
+<script>
+(function(){var q=new URLSearchParams(location.search),h=document.getElementById('h'),p=document.getElementById('p');
+function say(a,b){h.textContent=a;p.textContent=b}
+history.replaceState(null,'',location.pathname);
+if(!q.get('code')||!q.get('state'))return say(q.get('error')?'Gmail was not connected':'Sales App','Go back to the Sales App and tap Connect my Gmail.');
+fetch('https://script.google.com/macros/s/AKfycbxysqlWAJ1RKrNRCd9s6zqHCWqox-QT25rjK3HYoWGXiRMw5ddGod-Qc1owp1BWPPbK7g/exec',{method:'POST',body:JSON.stringify({a:'gDone',state:q.get('state'),code:q.get('code')})}).then(function(r){return r.json()}).then(function(r){
+r.ok?say('Gmail connected',r.name+' now saves its records in '+r.mail+'. Go back to the Sales App.'):say('Gmail was not connected',r.err)},function(){say('No answer yet','Check your internet, then go back to the Sales App and try again.')})})();
+</script></body></html>
