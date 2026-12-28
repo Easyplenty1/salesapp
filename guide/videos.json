@@ -1,6 +1,17 @@
 {
  "_lessons": [
   {
+   "id": "videos",
+   "after": "account",
+   "i": "sales",
+   "c": "c1",
+   "en": "\u25b6 Watch the videos (tap Pictures)",
+   "ha": "\u25b6 Kalli bidiyo (ku danna Hotuna)",
+   "yo": "\u25b6 Wo \u00e0w\u1ecdn f\u00edd\u00ed\u00f2 (\u1eb9 t\u1eb9 \u00c0w\u00f2r\u00e1n)",
+   "who": "all",
+   "t": ""
+  },
+  {
    "id": "cashsell",
    "after": "cashier",
    "i": "sell",
