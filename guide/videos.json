@@ -1,58 +1,90 @@
 {
+ "_lessons": [
+  {
+   "id": "cashsell",
+   "after": "cashier",
+   "i": "sell",
+   "c": "c3",
+   "en": "How a cashier sells goods",
+   "ha": "Yadda mai kar\u0253ar ku\u0257i yake sayarwa",
+   "yo": "B\u00ed ak\u00e1w\u00f3 \u1e63e \u0144 ta \u1ecdj\u00e0",
+   "who": "all",
+   "t": ""
+  }
+ ],
  "account": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "signin": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "cashier": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "price": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "sell": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "pack": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "exp": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "var": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "wt": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "svc": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "imei": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "rep": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  },
  "chg": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
+ },
+ "cashsell": {
+  "en": "",
+  "ha": "",
+  "yo": ""
  },
  "goods": {
   "en": "",
-  "ha": ""
+  "ha": "",
+  "yo": ""
  }
 }
