@@ -31,11 +31,11 @@
    },
    "ha": {
     "f": "1 Create account - Hausa.mp4",
-    "m": 2.2
+    "m": 2.5
    },
    "yo": {
     "f": "1 Create account - Yoruba.mp4",
-    "m": 2.1
+    "m": 2.5
    }
   },
   "signin": {
@@ -45,11 +45,11 @@
    },
    "ha": {
     "f": "2 Sign in - Hausa.mp4",
-    "m": 1.2
+    "m": 1.4
    },
    "yo": {
     "f": "2 Sign in - Yoruba.mp4",
-    "m": 1.2
+    "m": 1.3
    }
   },
   "cashier": {
@@ -59,11 +59,11 @@
    },
    "ha": {
     "f": "3 Add a cashier - Hausa.mp4",
-    "m": 1.0
+    "m": 1.2
    },
    "yo": {
     "f": "3 Add a cashier - Yoruba.mp4",
-    "m": 0.9
+    "m": 1.2
    }
   },
   "goods": {
@@ -77,7 +77,7 @@
    },
    "yo": {
     "f": "4 Add goods - Yoruba.mp4",
-    "m": 0.8
+    "m": 0.9
    }
   },
   "price": {
@@ -87,11 +87,11 @@
    },
    "ha": {
     "f": "5 Set the price - Hausa.mp4",
-    "m": 0.6
+    "m": 0.7
    },
    "yo": {
     "f": "5 Set the price - Yoruba.mp4",
-    "m": 0.6
+    "m": 0.7
    }
   },
   "sell": {
@@ -101,11 +101,11 @@
    },
    "ha": {
     "f": "6 Sell and give receipt - Hausa.mp4",
-    "m": 1.0
+    "m": 1.2
    },
    "yo": {
     "f": "6 Sell and give receipt - Yoruba.mp4",
-    "m": 1.0
+    "m": 1.1
    }
   },
   "cashsell": {
@@ -115,11 +115,11 @@
    },
    "ha": {
     "f": "7 How a cashier sells goods - Hausa.mp4",
-    "m": 3.1
+    "m": 3.6
    },
    "yo": {
     "f": "7 How a cashier sells goods - Yoruba.mp4",
-    "m": 2.9
+    "m": 3.3
    }
   }
  },
